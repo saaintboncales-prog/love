@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>For My Love ❤️</title>
+
+<style>
+body{
+background:#ffe6f0;
+font-family:Arial;
+text-align:center;
+padding-top:100px;
+overflow:hidden;
+}
+
+input{
+padding:12px;
+font-size:18px;
+border-radius:10px;
+border:none;
+}
+
+button{
+padding:12px 25px;
+font-size:18px;
+margin-top:15px;
+border:none;
+border-radius:10px;
+background:#ff4d88;
+color:white;
+}
+
+#surprise{
+display:none;
+}
+
+.heart{
+font-size:120px;
+animation:beat 1s infinite;
+}
+
+@keyframes beat{
+0%{transform:scale(1);}
+50%{transform:scale(1.2);}
+100%{transform:scale(1);}
+}
+</style>
+
+</head>
+
+<body>
+
+<div id="start">
+
+<h1>🌸 A Little Surprise 🌸</h1>
+
+<p>Type your name ❤️</p>
+
+<input id="name" placeholder="Your Name">
+
+<br>
+
+<button onclick="openLove()">Open ❤️</button>
+
+</div>
+
+<div id="surprise">
+
+<div class="heart">❤️</div>
+
+<h1 id="text"></h1>
+
+<p>
+thank you for choosing me and i love you everyday.️🌹
+<br><br>
+arha ko tambay ta.😏✨
+</p>
+
+</div>
+
+<script>
+
+function openLove(){
+
+let name=document.getElementById("name").value;
+
+document.getElementById("start").style.display="none";
+
+document.getElementById("surprise").style.display="block";
+
+document.getElementById("text").innerHTML="I Love You, "+name+" ❤️";
+
+}
+
+</script>
+
+</body>
+
+</html>
+
